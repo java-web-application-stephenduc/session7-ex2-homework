@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Cập nhật cửa hàng</title>
+</head>
+<body>
+<form th:action="@{/merchant/update-profile}" method="POST" th:object="${restaurant}">
+
+    <label for="restaurantName">Tên cửa hàng:</label>
+    <input type="text" id="restaurantName" th:field="*{name}" placeholder="Tên cửa hàng">
+
+    <br>
+
+    <label for="phone">Số điện thoại:</label>
+    <input type="text" id="phone" th:field="*{phone}" placeholder="SDT">
+
+    <br>
+
+    <label for="status">Đang mở cửa:</label>
+    <input type="checkbox" id="status" th:field="*{active}">
+
+    <br>
+
+    <button type="submit">Cập nhật</button>
+</form>
+</body>
+</html>
